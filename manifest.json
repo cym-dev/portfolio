@@ -1,0 +1,15 @@
+{
+  "short_name": "Y'dreo",
+  "name": "Y'dreo's Portfolio",
+  "icons": [
+    {
+      "src": "/profile.jpg",
+      "type": "image/jpeg",
+      "sizes": "377x377"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#142e50",
+  "background_color": "#f6f8fc"
+}
