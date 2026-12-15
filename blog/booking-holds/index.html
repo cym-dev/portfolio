@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-PH" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Choose the opening before the prerendered home page paints.
+      if (location.pathname === "/" && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        let mode = "full";
+        try {
+          if (localStorage.getItem("yd-opening-seen") &&
+              new URLSearchParams(location.search).get("tour") !== "1") mode = "brief";
+        } catch { /* Storage is optional. */ }
+        document.documentElement.dataset.opening = mode;
+      }
+    </script>
+    <title>When should a room go back on sale? | Y’dreo Marzan · Cabanatuan, Philippines</title>
+    <meta name="description" content="A booking can outlive an abandoned payment. Villa Maxima connects those two records so a room does not stay blocked indefinitely.">
+    <meta name="author" content="Channey Y'dreo Marzan" />
+    <link rel="canonical" href="https://ydreo.dev/blog/booking-holds/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/yd-monogram.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:site_name" content="Y'dreo" />
+    <meta property="og:title" content="When should a room go back on sale? | Y’dreo Marzan · Cabanatuan, Philippines">
+    <meta property="og:description" content="A booking can outlive an abandoned payment. Villa Maxima connects those two records so a room does not stay blocked indefinitely.">
+    <meta property="og:url" content="https://ydreo.dev/blog/booking-holds/" />
+    <meta property="og:image" content="https://ydreo.dev/ydreo-portrait.webp" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Channey Y’dreo Marzan" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","name":"When should a room go back on sale?","description":"A booking can outlive an abandoned payment. Villa Maxima connects those two records so a room does not stay blocked indefinitely.","url":"https://ydreo.dev/blog/booking-holds/","author":{"@type":"Person","name":"Channey Y'dreo Marzan","url":"https://ydreo.dev/"}}</script>
+    <script type="module" crossorigin src="/assets/index-DpotnPGn.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BUoujwJK.css">
+  </head>
+  <body>
+    <div id="root"><main id="detail" class="detail-page portfolio-wrap"><nav><a href="/">← Y’dreo.dev</a><button type="button" class="lang" title="Lumipat sa Filipino" aria-label="Lumipat sa Filipino">FIL</button><a href="/#contact">Let’s talk<!-- --> ↗</a></nav><article><header><small>Engineering notes · Y’dreo Marzan</small><h1>When should a room go back on sale?</h1><p>A booking can outlive an abandoned payment. Villa Maxima connects those two records so a room does not stay blocked indefinitely.</p></header><div lang="en"><section><h2>A hold is a promise</h2><p>A guest needs time to pay. During that window the resort needs to protect the room from a second booking. At Villa Maxima a scheduled check revisits unpaid reservations so that an abandoned checkout can give the room back.</p></section><section><h2>The awkward last second</h2><p>Consider a guest paying as the scheduled check starts. Reading a list of unpaid reservations is only the first step. A good release operation checks payment and hold status again when writing the change. A confirmed stay should never return to the available pool.</p></section><section><h2>Three cases worth testing</h2><p>I’d start with an expired unpaid hold, a confirmed payment and a repeated expiry check. Only the first case should change availability. I’d then try a payment arriving during the check and inspect the final reservation record.</p></section><a class="text-link mt-7" href="/projects/villa-maxima/">Explore <!-- -->Villa Maxima<!-- --> ↗</a></div></article><footer><nav><a href="/#notes">← All <!-- -->notes</a><a href="/#contact">Contact Y’dreo ↗</a></nav></footer><aside class="mini-guide" data-bot="false" aria-label="Mini Y&#x27;dreo"><span class="rabbit" role="img" aria-label="Bonyang, Dutch rabbit"><span>Bonyang</span></span><div id="mini-tip"></div><button type="button" aria-label="Pause Mini Y&#x27;dreo" aria-pressed="false"><span>Y&#x27;dreo</span></button><button type="button" class="mini-switch" aria-label="Switch to YD Bot" aria-describedby="mini-tip" title="Tap to transform · Drag to move · Double-tap for badminton"><i aria-hidden="true" class="mini-figure"></i><i aria-hidden="true" class="mini-bot"></i><i aria-hidden="true" class="mini-bike"></i><i aria-hidden="true" class="mini-boost"></i><i aria-hidden="true" class="mini-pose"></i><i aria-hidden="true" class="shift-ring"></i><i aria-hidden="true" class="shuttle"></i></button></aside></main></div>
+  </body>
+</html>

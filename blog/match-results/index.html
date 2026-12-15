@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-PH" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Choose the opening before the prerendered home page paints.
+      if (location.pathname === "/" && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        let mode = "full";
+        try {
+          if (localStorage.getItem("yd-opening-seen") &&
+              new URLSearchParams(location.search).get("tour") !== "1") mode = "brief";
+        } catch { /* Storage is optional. */ }
+        document.documentElement.dataset.opening = mode;
+      }
+    </script>
+    <title>From a court result to a league ranking | Y’dreo Marzan · Cabanatuan, Philippines</title>
+    <meta name="description" content="In Playbolt, the person reporting a score and the person reviewing it have different jobs.">
+    <meta name="author" content="Channey Y'dreo Marzan" />
+    <link rel="canonical" href="https://ydreo.dev/blog/match-results/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/yd-monogram.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:site_name" content="Y'dreo" />
+    <meta property="og:title" content="From a court result to a league ranking | Y’dreo Marzan · Cabanatuan, Philippines">
+    <meta property="og:description" content="In Playbolt, the person reporting a score and the person reviewing it have different jobs.">
+    <meta property="og:url" content="https://ydreo.dev/blog/match-results/" />
+    <meta property="og:image" content="https://ydreo.dev/ydreo-portrait.webp" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Channey Y’dreo Marzan" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","name":"From a court result to a league ranking","description":"In Playbolt, the person reporting a score and the person reviewing it have different jobs.","url":"https://ydreo.dev/blog/match-results/","author":{"@type":"Person","name":"Channey Y'dreo Marzan","url":"https://ydreo.dev/"}}</script>
+    <script type="module" crossorigin src="/assets/index-DpotnPGn.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BUoujwJK.css">
+  </head>
+  <body>
+    <div id="root"><main id="detail" class="detail-page portfolio-wrap"><nav><a href="/">← Y’dreo.dev</a><button type="button" class="lang" title="Lumipat sa Filipino" aria-label="Lumipat sa Filipino">FIL</button><a href="/#contact">Let’s talk<!-- --> ↗</a></nav><article><header><small>Engineering notes · Y’dreo Marzan</small><h1>From a court result to a league ranking</h1><p>In Playbolt, the person reporting a score and the person reviewing it have different jobs.</p></header><div lang="en"><section><h2>Start with attendance</h2><p>A score means little without knowing which players actually took part. A match at a verified facility gives the league a place to start. Attendance connects that event to the players who were there.</p></section><section><h2>Give review its own step</h2><p>Playbolt relies on independent officiating before a result contributes to the season. That distinction matters for the interface. A player needs to know whether a submitted score is awaiting review or already counted.</p></section><section><h2>Test the ranking, too</h2><p>A useful end-to-end check starts with two recorded positions. Submit a result, check that both positions are unchanged, then review the match and recalculate. Repeating the review should never award points twice.</p></section><a class="text-link mt-7" href="/projects/playbolt/">Explore <!-- -->Playbolt<!-- --> ↗</a></div></article><footer><nav><a href="/#notes">← All <!-- -->notes</a><a href="/#contact">Contact Y’dreo ↗</a></nav></footer><aside class="mini-guide" data-bot="false" aria-label="Mini Y&#x27;dreo"><span class="rabbit" role="img" aria-label="Bonyang, Dutch rabbit"><span>Bonyang</span></span><div id="mini-tip"></div><button type="button" aria-label="Pause Mini Y&#x27;dreo" aria-pressed="false"><span>Y&#x27;dreo</span></button><button type="button" class="mini-switch" aria-label="Switch to YD Bot" aria-describedby="mini-tip" title="Tap to transform · Drag to move · Double-tap for badminton"><i aria-hidden="true" class="mini-figure"></i><i aria-hidden="true" class="mini-bot"></i><i aria-hidden="true" class="mini-bike"></i><i aria-hidden="true" class="mini-boost"></i><i aria-hidden="true" class="mini-pose"></i><i aria-hidden="true" class="shift-ring"></i><i aria-hidden="true" class="shuttle"></i></button></aside></main></div>
+  </body>
+</html>
