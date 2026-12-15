@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-PH" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Choose the opening before the prerendered home page paints.
+      if (location.pathname === "/" && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        let mode = "full";
+        try {
+          if (localStorage.getItem("yd-opening-seen") &&
+              new URLSearchParams(location.search).get("tour") !== "1") mode = "brief";
+        } catch { /* Storage is optional. */ }
+        document.documentElement.dataset.opening = mode;
+      }
+    </script>
+    <title>Forge | Y’dreo Marzan · Cabanatuan, Philippines</title>
+    <meta name="description" content="Gym memberships, attendance and checkout">
+    <meta name="author" content="Channey Y'dreo Marzan" />
+    <link rel="canonical" href="https://ydreo.dev/projects/forge/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/yd-monogram.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:site_name" content="Y'dreo" />
+    <meta property="og:title" content="Forge | Y’dreo Marzan · Cabanatuan, Philippines">
+    <meta property="og:description" content="Gym memberships, attendance and checkout">
+    <meta property="og:url" content="https://ydreo.dev/projects/forge/" />
+    <meta property="og:image" content="https://ydreo.dev/ydreo-portrait.webp" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Channey Y'dreo Marzan" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Forge","description":"Gym memberships, attendance and checkout","url":"https://ydreo.dev/projects/forge/","creator":{"@type":"Person","name":"Channey Y'dreo Marzan","url":"https://ydreo.dev/"}}</script>
+    <script type="module" crossorigin src="/assets/index-liQf8UA3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-xbl8RIR0.css">
+  </head>
+  <body>
+    <div id="root"><main id="detail" class="detail-page portfolio-wrap"><nav><a href="/">← Y’dreo.dev</a><a href="/#contact">Let’s talk ↗</a></nav><article><header><small>Case study / Fitness center</small><h1>Forge</h1><p>Gym memberships, attendance and checkout</p></header><div class="detail-grid"><section class="demo" aria-label="Forge preview"><div class="demo-controls"><button data-mini-tip="See the desktop layout in a MacBook frame." aria-pressed="true">MacBook</button><button aria-pressed="false">Mobile</button></div><div class="device mac"><div class="device-screen" tabindex="0" role="region" aria-label="Forge desktop"><img src="/demos/forge-preview-1280.webp" loading="lazy" alt="Forge homepage preview"/></div></div></section><div> <h3 class="mt-5 font-medium">Challenge</h3><p>Staff need fast check-ins without mixing up members, purchases and branch permissions.</p><h3 class="mt-4 font-medium">Solution</h3><p>The gym workspace brings membership status, attendance and checkout together. Branch permissions limit the records each staff member can manage.</p><h3 class="mt-4 font-medium">Architecture</h3><ol class="flow-diagram mt-3 flex items-center gap-1 text-center text-sm max-sm:flex-col"><li class="flex flex-1 items-center gap-1 max-sm:w-full max-sm:flex-col"><span class="w-full rounded-xl bg-[var(--sage)] px-2 py-4">React + Redux</span></li><li class="flex flex-1 items-center gap-1 max-sm:w-full max-sm:flex-col"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right shrink-0 max-sm:rotate-90" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><span class="w-full rounded-xl bg-[var(--sage)] px-2 py-4">Express</span></li><li class="flex flex-1 items-center gap-1 max-sm:w-full max-sm:flex-col"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right shrink-0 max-sm:rotate-90" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><span class="w-full rounded-xl bg-[var(--sage)] px-2 py-4">MongoDB</span></li></ol><h3 class="mt-5 font-medium">Result</h3><p>Staff can check membership status and record attendance within their branch.</p><a data-mini-tip="Visit the live project." class="action mt-7" href="https://gym.ydreo.dev">Visit <!-- -->Forge<!-- --> ↗</a></div></div></article><footer><nav><a href="/#work">← All <!-- -->projects</a><a href="/#contact">Contact Y’dreo ↗</a></nav></footer><aside class="mini-guide" data-bot="false" aria-label="Mini Y&#x27;dreo"><div id="mini-tip"></div><button type="button" aria-label="Pause Mini Y&#x27;dreo" aria-pressed="false"><span>Y&#x27;dreo</span></button><button type="button" class="mini-switch" aria-label="Switch to YD Bot" aria-describedby="mini-tip" title="Tap to transform · Drag to move · Double-tap for badminton"><i aria-hidden="true" class="mini-figure"></i><i aria-hidden="true" class="mini-bot"></i><i aria-hidden="true" class="mini-bike"></i><i aria-hidden="true" class="mini-boost"></i><i aria-hidden="true" class="mini-pose"></i><i aria-hidden="true" class="shift-ring"></i><i aria-hidden="true" class="shuttle"></i><i aria-hidden="true" class="prop"></i></button></aside></main></div>
+  </body>
+</html>

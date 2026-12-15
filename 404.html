@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-PH" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Choose the opening before the prerendered home page paints.
+      if (location.pathname === "/" && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        let mode = "full";
+        try {
+          if (localStorage.getItem("yd-opening-seen") &&
+              new URLSearchParams(location.search).get("tour") !== "1") mode = "brief";
+        } catch { /* Storage is optional. */ }
+        document.documentElement.dataset.opening = mode;
+      }
+    </script>
+    <title>Page not found | Y’dreo Marzan · Cabanatuan, Philippines</title>
+    <meta name="description" content="Return to the farm.">
+    <meta name="author" content="Channey Y'dreo Marzan" />
+    <link rel="canonical" href="https://ydreo.dev/404.html" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/yd-monogram.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:site_name" content="Y'dreo" />
+    <meta property="og:title" content="Page not found | Y’dreo Marzan · Cabanatuan, Philippines">
+    <meta property="og:description" content="Return to the farm.">
+    <meta property="og:url" content="https://ydreo.dev/404.html" />
+    <meta property="og:image" content="https://ydreo.dev/ydreo-portrait.webp" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Channey Y'dreo Marzan" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="robots" content="noindex">
+    <script type="module" crossorigin src="/assets/index-liQf8UA3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-xbl8RIR0.css">
+  </head>
+  <body>
+    <div id="root"><link rel="preload" as="image" href="/mini-ydreo.webp"/><main class="lost"><div><strong>404</strong><h1>I took a wrong turn in the fields.</h1><a class="action" href="/">Back to the farm →</a></div><img src="/mini-ydreo.webp" alt="Mini Y’dreo"/></main></div>
+  </body>
+</html>

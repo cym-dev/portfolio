@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-PH" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Choose the opening before the prerendered home page paints.
+      if (location.pathname === "/" && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        let mode = "full";
+        try {
+          if (localStorage.getItem("yd-opening-seen") &&
+              new URLSearchParams(location.search).get("tour") !== "1") mode = "brief";
+        } catch { /* Storage is optional. */ }
+        document.documentElement.dataset.opening = mode;
+      }
+    </script>
+    <title>Web apps for everyday operations | Y’dreo Marzan · Cabanatuan, Philippines</title>
+    <meta name="description" content="Booking, membership and management tools that help staff keep track of their work in one place.">
+    <meta name="author" content="Channey Y'dreo Marzan" />
+    <link rel="canonical" href="https://ydreo.dev/services/web-apps-for-everyday-operations/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/yd-monogram.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:site_name" content="Y'dreo" />
+    <meta property="og:title" content="Web apps for everyday operations | Y’dreo Marzan · Cabanatuan, Philippines">
+    <meta property="og:description" content="Booking, membership and management tools that help staff keep track of their work in one place.">
+    <meta property="og:url" content="https://ydreo.dev/services/web-apps-for-everyday-operations/" />
+    <meta property="og:image" content="https://ydreo.dev/ydreo-portrait.webp" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Channey Y'dreo Marzan" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Web apps for everyday operations","description":"Booking, membership and management tools that help staff keep track of their work in one place.","url":"https://ydreo.dev/services/web-apps-for-everyday-operations/","provider":{"@type":"Person","name":"Channey Y'dreo Marzan","url":"https://ydreo.dev/"}}</script>
+    <script type="module" crossorigin src="/assets/index-liQf8UA3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-xbl8RIR0.css">
+  </head>
+  <body>
+    <div id="root"><link rel="preload" as="image" href="/projects/villa-maxima.webp"/><link rel="preload" as="image" href="/projects/forge-preview.webp"/><link rel="preload" as="image" href="/projects/paps-barbershop.webp"/><main id="detail" class="detail-page portfolio-wrap"><nav><a href="/">← Y’dreo.dev</a><a href="/#contact">Let’s talk ↗</a></nav><article><header><small>Services / Cabanatuan, Nueva Ecija</small><h1>Web apps for everyday operations</h1><p>Booking, membership and management tools that help staff keep track of their work in one place.</p></header><h2>Planning your project</h2><p>Walk through a single booking or check-in. Who can update the record, and what happens when a customer cancels?</p><h2>Related work</h2><div class="grid gap-7 sm:grid-cols-2"><a data-mini-tip="An unpaid booking can release the room for another guest." href="/projects/villa-maxima/"><img class="mb-4 aspect-video w-full rounded-2xl object-cover object-top" src="/projects/villa-maxima.webp" alt=""/>Villa Maxima<!-- --> ↗</a><a data-mini-tip="Staff can check membership status and record attendance within their branch." href="/projects/forge/"><img class="mb-4 aspect-video w-full rounded-2xl object-cover object-top" src="/projects/forge-preview.webp" alt=""/>Forge<!-- --> ↗</a><a data-mini-tip="A customer can choose a service and see times available for a specific barber." href="/projects/barber-booking/"><img class="mb-4 aspect-video w-full rounded-2xl object-cover object-top" src="/projects/paps-barbershop.webp" alt=""/>Barber Booking<!-- --> ↗</a></div></article><footer><nav><a href="/#services">← All <!-- -->services</a><a href="/#contact">Contact Y’dreo ↗</a></nav></footer><aside class="mini-guide" data-bot="false" aria-label="Mini Y&#x27;dreo"><div id="mini-tip"></div><button type="button" aria-label="Pause Mini Y&#x27;dreo" aria-pressed="false"><span>Y&#x27;dreo</span></button><button type="button" class="mini-switch" aria-label="Switch to YD Bot" aria-describedby="mini-tip" title="Tap to transform · Drag to move · Double-tap for badminton"><i aria-hidden="true" class="mini-figure"></i><i aria-hidden="true" class="mini-bot"></i><i aria-hidden="true" class="mini-bike"></i><i aria-hidden="true" class="mini-boost"></i><i aria-hidden="true" class="mini-pose"></i><i aria-hidden="true" class="shift-ring"></i><i aria-hidden="true" class="shuttle"></i><i aria-hidden="true" class="prop"></i></button></aside></main></div>
+  </body>
+</html>
